@@ -14,7 +14,7 @@ Please lower your refresh rate, the flap is so fast on Gaming laptop, I haven't 
 
 ## Prerequisites
 
-- [Bun](https://bun.sh) v1.4.2
+- [Bun](https://bun.sh) v1.5.0
 
 ## Installation
 
