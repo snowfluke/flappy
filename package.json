@@ -10,7 +10,7 @@
   "description": "Classic flappy bird in HTML5Canvas and sprite sheet",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "bun check && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
